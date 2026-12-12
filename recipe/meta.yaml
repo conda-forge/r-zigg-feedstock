@@ -3,7 +3,7 @@
 
 package:
   name: r-zigg
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 6ca47cc54af5b4decd80fbe420952c05c6aa7d3ddba9f489b8cccb2655082cec
 
 build:
-  number: 2
+  number: 3
   rpaths:
     - lib/R/lib/
     - lib/
